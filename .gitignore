@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+apache-jena-fuseki*/
+pet-temp/
+apache-jena-fuseki*
+*.ipynb
